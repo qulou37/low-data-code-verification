@@ -7,7 +7,7 @@ This repository hosts the companion preprints, audit toolkits, figures, and froz
 
 | Paper | Title | Zenodo DOI | Preprint PDF & Artifacts |
 |---|---|---|---|
-| **Paper 1** | *When Does Verification Help Low-Data Code Learning? Target Quality and Transfer Across Four Studies* | [10.5281/zenodo.24732163](https://doi.org/10.5281/zenodo.24732163) | [PDF](paper/paper1_preprint_JingchaoZhu.pdf) · [Audit Toolkit (`M1–M4`)](toolkit/) · [Figures](figures/) |
+| **Paper 1** | *When Does Verification Help Low-Data Code Learning? Target Quality and Transfer Across Four Studies* | [10.5281/zenodo.24732163](https://doi.org/10.5281/zenodo.24732163) | [PDF](paper1_preprint_JingchaoZhu.pdf) · [Audit Suite](anti_shortcut_audit.py) · [Lockbox Harness](airgap_lockbox.py) |
 | **Paper 2** | *Binary Verification for Text-to-SQL: Comparing Per-Task Selection and Cross-Task Corpus Admission Under a Shared Budget* | [10.5281/zenodo.24739831](https://doi.org/10.5281/zenodo.24739831) | [Paper 2 Folder (`paper2/`)](paper2/) · [PDF](paper2/paper2_preprint_JingchaoZhu.pdf) · [Retired Eval-24 Report & Scripts](paper2/artifacts/) |
 
 ---
@@ -24,16 +24,16 @@ This repository hosts the companion preprints, audit toolkits, figures, and froz
 
 **Author:** Jingchao Zhu (Independent Researcher)  
 **Zenodo DOI:** [10.5281/zenodo.24732163](https://doi.org/10.5281/zenodo.24732163)  
-**Preprint PDF:** [Download Full Paper (16 pages, PDF)](paper/paper1_preprint_JingchaoZhu.pdf)
+**Preprint PDF:** [Download Full Paper (16 pages, PDF)](paper1_preprint_JingchaoZhu.pdf)
 
 Official audit toolkit (`M1`–`M4`) and summary documentation accompanying *When Does Verification Help Low-Data Code Learning? Target Quality and Transfer Across Four Studies*.
 
-> **Scope & Benchmark Integrity:** This repository releases our pre-GPU anti-shortcut verification suite (`toolkit/anti_shortcut_audit.py`), air-gapped commit-before-unseal lockbox harness (`toolkit/airgap_lockbox.py`), and publication figures. Raw hidden evaluation test oracles for public benchmarks (`MBPP+`, `HumanEval+`, `BigCodeBench`) are intentionally omitted to prevent benchmark contamination.
+> **Scope & Benchmark Integrity:** This repository releases our pre-GPU anti-shortcut verification suite (`anti_shortcut_audit.py`), air-gapped commit-before-unseal lockbox harness (`airgap_lockbox.py`), and publication figures. Raw hidden evaluation test oracles for public benchmarks (`MBPP+`, `HumanEval+`, `BigCodeBench`) are intentionally omitted to prevent benchmark contamination.
 
 ### Key Visual Summaries
-![Two-Track Paired Experimental Design](figures/fig1_v2_paired_design.png)
-![Intervention Dose, Target Quality, and Unseen Transfer](figures/fig2_v2_target_vs_transfer.png)
-![Auxiliary Gradient Decomposition, Frozen Baselines, and Endpoint Reversal](figures/fig3_v2_aux_and_endpoints.png)
+![Two-Track Paired Experimental Design](fig1_v2_paired_design.png)
+![Intervention Dose, Target Quality, and Unseen Transfer](fig2_v2_target_vs_transfer.png)
+![Auxiliary Gradient Decomposition, Frozen Baselines, and Endpoint Reversal](fig3_v2_aux_and_endpoints.png)
 
 ---
 
