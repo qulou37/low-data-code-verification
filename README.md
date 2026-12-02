@@ -1,16 +1,39 @@
-# When Does Verification Help Low-Data Code Learning? Target Quality and Transfer Across Four Studies
+# Low-Data Verification & Corpus Curation — Preprints & Reproducibility Archives
 
 **Author:** Jingchao Zhu (Independent Researcher)  
-**Preprint PDF:** [Download Full Paper (16 pages, PDF)](paper1_preprint_JingchaoZhu.pdf)
+**Contact:** `2829657779@qq.com`
+
+This repository hosts the companion preprints, audit toolkits, figures, and frozen evaluation ledgers for our research series on verification-guided low-data learning and corpus admission:
+
+| Paper | Title | Zenodo DOI | Preprint PDF & Artifacts |
+|---|---|---|---|
+| **Paper 1** | *When Does Verification Help Low-Data Code Learning? Target Quality and Transfer Across Four Studies* | [10.5281/zenodo.24732163](https://doi.org/10.5281/zenodo.24732163) | [PDF](paper/paper1_preprint_JingchaoZhu.pdf) · [Audit Toolkit (`M1–M4`)](toolkit/) · [Figures](figures/) |
+| **Paper 2** | *Binary Verification for Text-to-SQL: Comparing Per-Task Selection and Cross-Task Corpus Admission Under a Shared Budget* | [10.5281/zenodo.24739831](https://doi.org/10.5281/zenodo.24739831) | [Paper 2 Folder (`paper2/`)](paper2/) · [PDF](paper2/paper2_preprint_JingchaoZhu.pdf) · [Retired Eval-24 Report & Scripts](paper2/artifacts/) |
+
+---
+
+## Paper 2 Highlight: Binary Verification for Text-to-SQL (`paper2/`)
+
+- **Zenodo Preprint (v1 DOI):** [10.5281/zenodo.24739831](https://doi.org/10.5281/zenodo.24739831) (Concept DOI: `10.5281/zenodo.24739830`)
+- **Full Documentation, Figures, Retired `Eval-24` Report & SHA256 Governance Ledger:** See [`paper2/README.md`](paper2/README.md)
+- **Summary (Branch 3):** Across 24 independent databases (16 Spider, 8 BIRD) and 6 open-source models, the pre-registered joint primary gate (`H1`: `UnifiedVoI` vs. `RRProbe` on `Qwen2.5-7B`) was not met (`AURC` $-4.63$ pts $[-8.53, -1.50]$ passed; `C50` $-1.32$ pts $[-8.05, +2.61]$ missed). The prespecified early-stopping control (`ES_RRProbe`) captured $92.6\%$ of the `AURC` gain at one-third scheduler wall-clock cost ($2.08\text{ s}$ vs. $5.97\text{ s}$), while disagreement-only `Online_SoftES` met online non-inferiority ($+0.41$, upper bound $+0.92 < +1.50$) using $45.1\%$ of queries ($173/384$).
+
+---
+
+# Paper 1: When Does Verification Help Low-Data Code Learning? Target Quality and Transfer Across Four Studies
+
+**Author:** Jingchao Zhu (Independent Researcher)  
+**Zenodo DOI:** [10.5281/zenodo.24732163](https://doi.org/10.5281/zenodo.24732163)  
+**Preprint PDF:** [Download Full Paper (16 pages, PDF)](paper/paper1_preprint_JingchaoZhu.pdf)
 
 Official audit toolkit (`M1`–`M4`) and summary documentation accompanying *When Does Verification Help Low-Data Code Learning? Target Quality and Transfer Across Four Studies*.
 
-> **Scope & Benchmark Integrity:** This repository releases our pre-GPU anti-shortcut verification suite (`anti_shortcut_audit.py`), air-gapped commit-before-unseal lockbox harness (`airgap_lockbox.py`), and publication figures. Raw hidden evaluation test oracles for public benchmarks (`MBPP+`, `HumanEval+`, `BigCodeBench`) are intentionally omitted to prevent benchmark contamination.
+> **Scope & Benchmark Integrity:** This repository releases our pre-GPU anti-shortcut verification suite (`toolkit/anti_shortcut_audit.py`), air-gapped commit-before-unseal lockbox harness (`toolkit/airgap_lockbox.py`), and publication figures. Raw hidden evaluation test oracles for public benchmarks (`MBPP+`, `HumanEval+`, `BigCodeBench`) are intentionally omitted to prevent benchmark contamination.
 
 ### Key Visual Summaries
-![Two-Track Paired Experimental Design](fig1_v2_paired_design.png)
-![Intervention Dose, Target Quality, and Unseen Transfer](fig2_v2_target_vs_transfer.png)
-![Auxiliary Gradient Decomposition, Frozen Baselines, and Endpoint Reversal](fig3_v2_aux_and_endpoints.png)
+![Two-Track Paired Experimental Design](figures/fig1_v2_paired_design.png)
+![Intervention Dose, Target Quality, and Unseen Transfer](figures/fig2_v2_target_vs_transfer.png)
+![Auxiliary Gradient Decomposition, Frozen Baselines, and Endpoint Reversal](figures/fig3_v2_aux_and_endpoints.png)
 
 ---
 
