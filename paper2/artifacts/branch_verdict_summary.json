@@ -1,0 +1,105 @@
+{
+  "report_mode": "eval24",
+  "branch": 3,
+  "branch_label": "Branch 3: H1 DID NOT PASS pre-registered joint gate",
+  "h1_reported_pass": false,
+  "h1_recomputed_pass": false,
+  "h1_conditions": {
+    "c50_diff_le_neg4": false,
+    "c50_ci95_hi_lt_0": false,
+    "aurc_diff_le_neg2": true,
+    "aurc_ci95_hi_lt_0": true,
+    "c50_raw": {
+      "point_a": 12.883308897928842,
+      "point_b": 14.206090266449156,
+      "diff_a_minus_b": -1.3227813685203138,
+      "ci95": [
+        -8.047134725428,
+        2.6146898027097727
+      ],
+      "upper95_onesided": 1.954397394136807
+    },
+    "aurc_raw": {
+      "point_a": 17.61462594806614,
+      "point_b": 22.247352564178605,
+      "diff_a_minus_b": -4.632726616112464,
+      "ci95": [
+        -8.527253806937015,
+        -1.5016101219147444
+      ],
+      "upper95_onesided": -1.8948222764004328
+    }
+  },
+  "secondary_u_minus_e": {
+    "clear_advantage_both": false,
+    "c50_raw": {
+      "point_a": 12.883308897928842,
+      "point_b": 13.539967373572596,
+      "diff_a_minus_b": -0.6566584756437539,
+      "ci95": [
+        -3.981660231660231,
+        2.1812080536912752
+      ],
+      "upper95_onesided": 1.7515923566878975
+    },
+    "aurc_raw": {
+      "point_a": 17.61462594806614,
+      "point_b": 17.95792184544502,
+      "diff_a_minus_b": -0.34329589737888,
+      "ci95": [
+        -0.8421830572012325,
+        0.08824996630612247
+      ],
+      "upper95_onesided": 0.021590828325951605
+    },
+    "es_gain_share_c50": {
+      "numerator_r_minus_e": 0.6661228928765599,
+      "denominator_r_minus_u": 1.3227813685203138,
+      "u_minus_e": -0.6566584756437539,
+      "share": 0.5035774684532309
+    },
+    "es_gain_share_aurc": {
+      "numerator_r_minus_e": 4.289430718733584,
+      "denominator_r_minus_u": 4.632726616112464,
+      "u_minus_e": -0.34329589737888,
+      "share": 0.9258976568604527
+    }
+  },
+  "h3_decoupling": {
+    "reported_full_fixed_pass": false,
+    "recomputed_full_fixed_pass": false,
+    "onrisk_noninf_pass": true,
+    "fixed_queue_query_ratio": 0.4505208333333333,
+    "fixed_queue_query_ratio_pass": true,
+    "population_query_ratio_ci_pass": true,
+    "offline_c50_superiority_pass": false,
+    "s_minus_u_onrisk_raw": {
+      "point_a": 28.974477535342263,
+      "point_b": 28.560997023189483,
+      "diff_a_minus_b": 0.4134805121527805,
+      "ci95": [
+        -0.1484490885416676,
+        1.0165067708333382
+      ],
+      "upper95_onesided": 0.9150239149305506
+    },
+    "s_over_u_qratio_raw": {
+      "point_fixed_queue": 0.4505208333333333,
+      "ci95": [
+        0.3983516483516483,
+        0.5024154589371981
+      ],
+      "upper95_onesided": 0.4936708860759494
+    },
+    "u_minus_s_c50_raw": {
+      "point_a": 12.883308897928842,
+      "point_b": 15.823817292006526,
+      "diff_a_minus_b": -2.9405083940776837,
+      "ci95": [
+        -9.499773506762441,
+        1.437699680511182
+      ],
+      "upper95_onesided": 0.6908462867012091
+    }
+  }
+}

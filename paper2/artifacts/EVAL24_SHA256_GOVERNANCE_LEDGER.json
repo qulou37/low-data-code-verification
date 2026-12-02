@@ -1,0 +1,22 @@
+{
+  "paper": "Binary Verification for Text-to-SQL: Comparing Per-Task Selection and Cross-Task Corpus Admission Under a Shared Budget",
+  "author": "Jingchao Zhu",
+  "zenodo_version_doi": "10.5281/zenodo.24739831",
+  "zenodo_concept_doi": "10.5281/zenodo.24739830",
+  "eval24_retired_utc": "2026-12-02T02:10:05Z",
+  "branch_verdict": "Branch 3 (H1 joint gate not met; AURC passed both gates, C50 missed; E captured 92.6% of AURC gain; H3 online non-inferiority & <=50% budget passed, offline C50 crossed zero)",
+  "phase_b_amendment": {
+    "auditor": "IndependentSQLAuditorV5VMOpsR2",
+    "sqlite_version": "3.54.1",
+    "max_vm_ops": 250000000,
+    "vm_limit_hits_on_eval24": 0
+  },
+  "cryptographic_sha256_digests": {
+    "ORIG_MANIFEST_SHA256": "f63d64dcd811f81fb2e48a47d76eddec73da96e56a386158540489639b493011",
+    "COMMIT_SHA256": "dff61741c42880c6598db8fae1dffee19d2239e1309e5884976619faf268a5ae",
+    "AUDIT_PREFIX_SHA256_2269B": "b6632e65eecd972f64f651893137c9ce057057d310863fc47651daf045a7ef86",
+    "AMENDMENT_V2_MANIFEST_SHA256": "8bc8e4549efc6af55c583e5d2d5c266ee545df911715e8e4580165cc648e95ad",
+    "REPORT_SHA256": "5be140a36658d0d25226e5cf2bece1f764410a3d12031b16c87dc37e6896e6c7",
+    "PREPRINT_PDF_SHA256": "60139b0edee8a7f902834e6acb31a57143f86ba0538682635e6280a48bd71cef"
+  }
+}
