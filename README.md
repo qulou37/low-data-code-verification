@@ -1,16 +1,17 @@
 # Low-Data Adaptation, Verification & Geometric Generalization — Four-Paper Preprint & Reproducibility Archive
 
-**Author:** Jingchao Zhu (Independent Researcher)  
-**Contact:** 2829657779@qq.com
+**Author:** Jingchao Zhu (Independent Researcher / Zhejiang Yuexiu University)  
+**ORCID:** [0009-0003-1195-5662](https://orcid.org/0009-0003-1195-5662)  
+**Contact:** 2234282@stu.zyufl.edu.cn / 2829657779@qq.com
 
 This repository hosts the companion preprints (native TMLR LaTeX PDFs + full Overleaf source bundles), audit toolkits, figures, and frozen evaluation ledgers for our four-paper empirical series on finite-corpus efficient learning:
 
-| Paper | Title | Status / Zenodo | Preprint PDF & Artifacts |
+| Paper | Title | Zenodo DOI | Preprint PDF & Artifacts |
 |---|---|---|---|
-| **Paper 1 (v2)** | *When Does Verification Help Low-Data Code Learning? Target Quality and Transfer Across Four Studies* | [10.5281/zenodo.24732163](https://doi.org/10.5281/zenodo.24732163) (v2 ready) | [PDF](paper1_preprint_JingchaoZhu.pdf) · [LaTeX Source](paper1_overleaf_bundle_v2.zip) · [Audit Suite](anti_shortcut_audit.py) · [Lockbox Harness](airgap_lockbox.py) |
-| **Paper 2 (v2)** | *Binary Verification for Text-to-SQL: Comparing Per-Task Selection and Cross-Task Corpus Admission Under a Shared Budget* | [10.5281/zenodo.24739831](https://doi.org/10.5281/zenodo.24739831) (v2 ready) | [Folder (paper2/)](paper2/) · [PDF](paper2/paper2_preprint_JingchaoZhu.pdf) · [LaTeX Source](paper2/paper2_overleaf_bundle_v2.zip) |
-| **Paper 3 (v1)** | *When Premature Compression Hurts: Pre-Question Clause Distillation vs. Raw Retrieval in Legal Contract Inference* | Zenodo draft ready | [Folder (paper3/)](paper3/) · [PDF](paper3/paper3_preprint_JingchaoZhu.pdf) · [LaTeX Source](paper3/paper3_overleaf_bundle.zip) |
-| **Paper 4 (v1)** | *Beyond Tangent Interpolation: Off-Tangent Geometry and Generalization in Few-Shot Low-Rank Adaptation* | Zenodo draft ready | [Folder (paper4/)](paper4/) · [PDF](paper4/paper4_preprint_JingchaoZhu.pdf) · [LaTeX Source](paper4/paper4_overleaf_bundle.zip) |
+| **Paper 1 (v2)** | *When Does Verification Help Low-Data Code Learning? Target Quality and Transfer Across Four Studies* | [10.5281/zenodo.24799036](https://doi.org/10.5281/zenodo.24799036) (v1: [24732163](https://doi.org/10.5281/zenodo.24732163)) | [PDF](paper1_preprint_JingchaoZhu.pdf) · [LaTeX Source](paper1_overleaf_bundle_v2.zip) · [Audit Suite](anti_shortcut_audit.py) · [Lockbox Harness](airgap_lockbox.py) |
+| **Paper 2 (v2)** | *Binary Verification for Text-to-SQL: Comparing Per-Task Selection and Cross-Task Corpus Admission Under a Shared Budget* | [10.5281/zenodo.24799111](https://doi.org/10.5281/zenodo.24799111) (v1: [24739831](https://doi.org/10.5281/zenodo.24739831)) | [Folder (paper2/)](paper2/) · [PDF](paper2/paper2_preprint_JingchaoZhu.pdf) · [LaTeX Source](paper2/paper2_overleaf_bundle_v2.zip) |
+| **Paper 3 (v1)** | *When Premature Compression Hurts: Pre-Question Clause Distillation vs. Raw Retrieval in Legal Contract Inference* | [10.5281/zenodo.24799206](https://doi.org/10.5281/zenodo.24799206) | [Folder (paper3/)](paper3/) · [PDF](paper3/paper3_preprint_JingchaoZhu.pdf) · [LaTeX Source](paper3/paper3_overleaf_bundle.zip) |
+| **Paper 4 (v1)** | *Beyond Tangent Interpolation: Off-Tangent Geometry and Generalization in Few-Shot Low-Rank Adaptation* | [10.5281/zenodo.24799355](https://doi.org/10.5281/zenodo.24799355) | [Folder (paper4/)](paper4/) · [PDF](paper4/paper4_preprint_JingchaoZhu.pdf) · [LaTeX Source](paper4/paper4_overleaf_bundle.zip) |
 
 ---
 
